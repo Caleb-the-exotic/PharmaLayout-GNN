@@ -1,0 +1,1 @@
+# PharmaLayout AI Copilot Package
